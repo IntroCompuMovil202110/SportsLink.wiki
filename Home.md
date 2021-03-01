@@ -14,7 +14,7 @@
 ***
 
 ### Santiago Andres Caroprese Hidalgo
-Tengo 20 años. Soy estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Estoy haciendo enfasís en construcción de software, sistemas inteligentes y complementaria en lenguas.
+Tengo 21 años. Soy estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Estoy haciendo enfasís en construcción de software, sistemas inteligentes y complementaria en lenguas.
 ***
 
 ## Entregables
