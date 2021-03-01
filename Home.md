@@ -6,7 +6,8 @@
 ***
 
 ### Ivan Dario Sandoval Acosta
-
+![](https://media-exp1.licdn.com/dms/image/C5603AQHObB6ptEuNWQ/profile-displayphoto-shrink_200_200/0/1571632452033?e=1620259200&v=beta&t=R3uWoAQyEBgV1RaQORcDRY6qJPmSipAIkV0q7fF_2jo)
+<br>Soy estudiante de décimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, realicé el énfasis de computación gráfica, y complementarias en los departamentos de lenguas y matemáticas.
 ***
 
 ### Joan Sebastian Velandia Guataquira
