@@ -42,9 +42,3 @@ Soy de Bogotá, estoy en mis 21 años, estudiante de noveno semestre de Ingenier
 <img src="https://user-images.githubusercontent.com/66383253/109584107-fb209400-7ace-11eb-94ad-63b705d733af.jpg" border="" width="200" ><br></br>
 Tengo 21 años. Nací en Arauca. Soy estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Estoy haciendo enfasís en construcción de software, sistemas inteligentes y complementaria en lenguas (Alemán y Japonés). Me gusta la literatura de ciencia ficción y fantasía.
 ***
-
-## Entregables
-### Diagrama de casos de uso
-![](https://imgur.com/4YeTmee.png)
-### Diagrama de clases
-![](https://imgur.com/Qxp5nTe.png)
