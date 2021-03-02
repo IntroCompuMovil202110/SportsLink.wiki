@@ -16,6 +16,7 @@ Systems engineering student. I love basketball, videogames, software development
 ***
 
 ### Santiago Andres Caroprese Hidalgo
+![](https://user-images.githubusercontent.com/66383253/109584107-fb209400-7ace-11eb-94ad-63b705d733af.jpg)
 Tengo 21 años. Soy estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Estoy haciendo enfasís en construcción de software, sistemas inteligentes y complementaria en lenguas.
 ***
 
