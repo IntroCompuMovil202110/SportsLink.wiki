@@ -2,7 +2,8 @@
 # Proyecto: SportsLink
 ## Integrantes
 ### Diego Fernando Trujillo Alvarez
-
+![](https://www.facebook.com/photo?fbid=3934857219919152&set=a.146476722090573)
+Nací el 22 de julio del año 2000 en Neiva, Huila (Colombia). Estudié en el colegio Claretiano Gustavo Torres Parra en Neiva. Actualmente cursa el noveno semestre de ingenieria de sistemas en la Pontificia Univierdad Javeriana sede Bogotá con énfasis de computación gráfica y construcción de software. En mis tiempos libres me gusta ver series y jugar videojuegos.
 ***
 
 ### Ivan Dario Sandoval Acosta
