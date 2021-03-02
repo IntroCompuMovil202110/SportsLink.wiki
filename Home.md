@@ -2,7 +2,6 @@
 # Proyecto: SportsLink
 ## Integrantes
 ### Diego Fernando Trujillo Alvarez
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/103474783_3934857223252485_4106453763889779748_n.jpg?_nc_cat=107&ccb=3&_nc_sid=174925&_nc_ohc=0GeNaazZ9XQAX98JlQR&_nc_ht=scontent-bog1-1.xx&oh=9fc129d92cc46dd54b7e5543fb790541&oe=6064D14B)
 <img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/103474783_3934857223252485_4106453763889779748_n.jpg?_nc_cat=107&ccb=3&_nc_sid=174925&_nc_ohc=0GeNaazZ9XQAX98JlQR&_nc_ht=scontent-bog1-1.xx&oh=9fc129d92cc46dd54b7e5543fb790541&oe=6064D14B" border="" width="200" ><br></br>
 Nací el 22 de julio del año 2000 en Neiva, Huila (Colombia). Estudié en el colegio Claretiano Gustavo Torres Parra en Neiva. Actualmente cursa el noveno semestre de ingenieria de sistemas en la Pontificia Univierdad Javeriana sede Bogotá con énfasis de computación gráfica y construcción de software. En mis tiempos libres me gusta ver series y jugar videojuegos.
 ***
