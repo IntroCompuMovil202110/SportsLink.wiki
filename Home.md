@@ -3,7 +3,7 @@
 # Entrega 1
 
 1. Diagrama de clases [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/DiagramaDeClases.PNG)
-2. Diagrama de casos de uso 
+2. Diagrama de casos de uso [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/Diagrama%20de%20casos%20de%20uso.jpeg)
 3. Lista de MockUps [Link](https://github.com/IntroCompuMovil202110/SportsLink/tree/main/MockUps)
 > 1. [Iniciar sesión](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/IniciarSesion.PNG)
 > 1. [Registrar](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/registrar.PNG)
@@ -17,6 +17,8 @@
 > 1. [Perfil propio](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/perfilPropio.PNG)
 > 1. [Perfil de otro usuario](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/perfilOtro.PNG)
 > 1. [Ruta a lugar de encuentro](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/rutaEncuentro.PNG)
+> 1. [Paisajes](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/Paisajes.PNG)
+> 1. [Mis encuentros](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/misEncuentros.PNG)
 
 ## Integrantes
 ### Diego Fernando Trujillo Alvarez
