@@ -11,7 +11,8 @@
 ***
 
 ### Joan Sebastian Velandia Guataquira
-
+![imgJV](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-1/p160x160/90042938_2621986594724858_1558820489881714688_n.jpg?_nc_cat=111&ccb=3&_nc_sid=7206a8&_nc_ohc=GPNYlMrEGdoAX_JhFp7&_nc_ht=scontent-bog1-1.xx&tp=6&oh=9cb0ea38898dfb7ab64e66f7a741477a&oe=6064F137)
+Systems engineering student. I love basketball, videogames, software development and data science. 
 ***
 
 ### Santiago Andres Caroprese Hidalgo
