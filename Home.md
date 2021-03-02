@@ -1,7 +1,10 @@
 # Grupo: Nokia1100
 # Proyecto: SportsLink
 # Entrega 1
-1. Lista de MockUps [Link](https://github.com/IntroCompuMovil202110/SportsLink/tree/main/MockUps)
+
+1. Diagrama de clases [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/DiagramaDeClases.PNG)
+2. Diagrama de casos de uso 
+3. Lista de MockUps [Link](https://github.com/IntroCompuMovil202110/SportsLink/tree/main/MockUps)
 ## Integrantes
 ### Diego Fernando Trujillo Alvarez
 <img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/103474783_3934857223252485_4106453763889779748_n.jpg?_nc_cat=107&ccb=3&_nc_sid=174925&_nc_ohc=0GeNaazZ9XQAX98JlQR&_nc_ht=scontent-bog1-1.xx&oh=9fc129d92cc46dd54b7e5543fb790541&oe=6064D14B" border="" width="200" ><br></br>
