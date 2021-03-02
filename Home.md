@@ -2,7 +2,7 @@
 # Proyecto: SportsLink
 # Entrega 1
 
-1. Canvas 
+1. Canvas [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Documentos/Canvas.PNG)
 2. Diagrama de clases [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/DiagramaDeClases.PNG)
 3. Diagrama de casos de uso [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/Diagrama%20de%20casos%20de%20uso.jpeg)
 4. Lista de MockUps [Link](https://github.com/IntroCompuMovil202110/SportsLink/tree/main/MockUps)
