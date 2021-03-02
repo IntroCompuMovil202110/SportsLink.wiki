@@ -14,7 +14,9 @@
 > 1. [Encuentro como participante](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/Encuentro.PNG)
 > 1. [Crear recorrido automático](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/Recorrido1.PNG)
 > 1. [Crear recorrido manual](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/Recorrido2.PNG)
-> 1. 
+> 1. [Perfil propio](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/perfilPropio.PNG)
+> 1. [Perfil de otro usuario](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/perfilOtro.PNG)
+> 1. [Ruta a lugar de encuentro](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/MockUps/rutaEncuentro.PNG)
 
 ## Integrantes
 ### Diego Fernando Trujillo Alvarez
