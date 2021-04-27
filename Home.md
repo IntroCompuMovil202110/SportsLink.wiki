@@ -1,6 +1,6 @@
 # Grupo: Nokia1100
 # Proyecto: SportsLink
-# Entrega 1
+# Entregas
 
 1. Canvas [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Documentos/Canvas.PNG)
 2. Diagrama de clases [Link](https://github.com/IntroCompuMovil202110/SportsLink/blob/main/Diagramas/DiagramaDeClases.PNG)
